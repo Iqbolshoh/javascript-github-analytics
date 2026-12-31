@@ -56,7 +56,7 @@ It allows users to visualize GitHub profiles, track developer insights, and expl
 ## 📂 Project Structure
 
 ```text id="cp1"
-developer-analytics-dashboard/
+javascript-github-analytics/
 │
 ├── index.html
 ├── about.html
